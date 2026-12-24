@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "toy": "node toy.ts",
+    "ingest": "node ingest.ts",
+    "eval": "node eval.ts",
+    "rank": "node rank.ts"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.ts",
+    "ask": "node ask.ts",
+    "unanswerable": "node unanswerable.ts",
+    "context-size": "node context-size.ts"
+  }
+}

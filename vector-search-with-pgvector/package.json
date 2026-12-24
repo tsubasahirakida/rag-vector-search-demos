@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.ts",
+    "search": "node search.ts",
+    "examples": "node examples.ts",
+    "operators": "node operators.ts",
+    "explain": "node explain.ts"
+  }
+}

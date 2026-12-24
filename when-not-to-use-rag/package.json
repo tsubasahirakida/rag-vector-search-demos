@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cost": "node cost.ts",
+    "full": "node full-context.ts",
+    "agent": "node search-tool.ts"
+  }
+}
