@@ -2,3 +2,5 @@ node_modules/
 .cache/
 *.log
 .env
+*.vectors.json
+results/*.local.json

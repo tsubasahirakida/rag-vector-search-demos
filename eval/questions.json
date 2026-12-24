@@ -1,0 +1,370 @@
+[
+  {
+    "id": "p01",
+    "type": "paraphrase",
+    "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+    "doc": "work-hours.md",
+    "section": "フレックスタイム制",
+    "evidence": "10時30分から15時00分"
+  },
+  {
+    "id": "p02",
+    "type": "paraphrase",
+    "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+    "doc": "work-hours.md",
+    "section": "時間外労働の事前申請",
+    "evidence": "当日の15時00分までに"
+  },
+  {
+    "id": "p03",
+    "type": "paraphrase",
+    "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+    "doc": "work-hours.md",
+    "section": "勤務間インターバル",
+    "evidence": "翌日の始業は10時00分以降"
+  },
+  {
+    "id": "p04",
+    "type": "paraphrase",
+    "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+    "doc": "annual-leave.md",
+    "section": "繰り越しと時効",
+    "evidence": "付与した日から2年で時効により消える"
+  },
+  {
+    "id": "p05",
+    "type": "paraphrase",
+    "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+    "doc": "special-leave.md",
+    "section": "慶弔の申請に必要な書類",
+    "evidence": "会葬礼状か葬儀の案内の写し"
+  },
+  {
+    "id": "p06",
+    "type": "paraphrase",
+    "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+    "doc": "special-leave.md",
+    "section": "災害と公共交通機関の停止",
+    "evidence": "止まった時間を特別休暇とする"
+  },
+  {
+    "id": "p07",
+    "type": "paraphrase",
+    "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+    "doc": "childcare-family-care.md",
+    "section": "育児休業中の給与と手当",
+    "evidence": "育児休業中の給与は支給しない"
+  },
+  {
+    "id": "p08",
+    "type": "paraphrase",
+    "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+    "doc": "childcare-family-care.md",
+    "section": "介護休業",
+    "evidence": "通算93日まで"
+  },
+  {
+    "id": "p09",
+    "type": "paraphrase",
+    "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+    "doc": "remote-work.md",
+    "section": "勤務場所",
+    "evidence": "公共の場所では、会社の端末で業務をしない"
+  },
+  {
+    "id": "p10",
+    "type": "paraphrase",
+    "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+    "doc": "absence-and-leave-of-absence.md",
+    "section": "復職の手続き",
+    "evidence": "主治医の診断書を添えて「復職願」"
+  },
+  {
+    "id": "p11",
+    "type": "paraphrase",
+    "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+    "doc": "expense-claim.md",
+    "section": "申請の締切と支払日",
+    "evidence": "毎月25日に給与と同じ口座へ振り込む"
+  },
+  {
+    "id": "p12",
+    "type": "paraphrase",
+    "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+    "doc": "expense-claim.md",
+    "section": "交通費の精算",
+    "evidence": "22時以降の帰宅"
+  },
+  {
+    "id": "p13",
+    "type": "paraphrase",
+    "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+    "doc": "travel-domestic.md",
+    "section": "宿泊費の上限",
+    "evidence": "東京23区、大阪市 | 13,000円"
+  },
+  {
+    "id": "p14",
+    "type": "paraphrase",
+    "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+    "doc": "entertainment.md",
+    "section": "社外との会食",
+    "evidence": "夕食が10,000円"
+  },
+  {
+    "id": "p15",
+    "type": "paraphrase",
+    "question": "お客さんからもらった高そうな品物はどうすればいい？",
+    "doc": "entertainment.md",
+    "section": "贈り物を受け取る",
+    "evidence": "礼状を添えて返送する"
+  },
+  {
+    "id": "p16",
+    "type": "paraphrase",
+    "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+    "doc": "vpn.md",
+    "section": "紛失や不審な通知",
+    "evidence": "承認せずに「拒否」を押し"
+  },
+  {
+    "id": "p17",
+    "type": "paraphrase",
+    "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+    "doc": "password.md",
+    "section": "ロックされたとき",
+    "evidence": "15分経つと自動で解除される"
+  },
+  {
+    "id": "p18",
+    "type": "paraphrase",
+    "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+    "doc": "devices.md",
+    "section": "紛失と盗難",
+    "evidence": "1時間以内に情報システム部の緊急連絡先"
+  },
+  {
+    "id": "p19",
+    "type": "paraphrase",
+    "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+    "doc": "security-incident.md",
+    "section": "誤送信の対応",
+    "evidence": "情報システム部の指示を受けてから"
+  },
+  {
+    "id": "p20",
+    "type": "paraphrase",
+    "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+    "doc": "software-request.md",
+    "section": "生成AIの利用",
+    "evidence": "入力してはいけない情報は次のとおり。顧客の名前や連絡先"
+  },
+  {
+    "id": "p21",
+    "type": "paraphrase",
+    "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+    "doc": "shredder.md",
+    "section": "停止したときの対処",
+    "evidence": "電源を入れたまま30分以上待つ"
+  },
+  {
+    "id": "p22",
+    "type": "paraphrase",
+    "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+    "doc": "support-intake.md",
+    "section": "緊急度の判定",
+    "evidence": "30分以内に保守担当者から折り返す"
+  },
+  {
+    "id": "p23",
+    "type": "paraphrase",
+    "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+    "doc": "returns-exchange.md",
+    "section": "初期不良の交換",
+    "evidence": "到着から14日以内"
+  },
+  {
+    "id": "p24",
+    "type": "paraphrase",
+    "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+    "doc": "repair-flow.md",
+    "section": "代替機の貸し出し",
+    "evidence": "同等の機種の代替機を無償で貸し出す"
+  },
+  {
+    "id": "p25",
+    "type": "paraphrase",
+    "question": "会社に入って最初の日は、何を持っていけばいい？",
+    "doc": "onboarding.md",
+    "section": "最初の1週間の過ごし方",
+    "evidence": "給与の振込先の口座が分かるもの"
+  },
+
+  {
+    "id": "k01",
+    "type": "keyword",
+    "question": "E-4012",
+    "doc": "product-error-codes.md",
+    "section": "定着と現像のエラー",
+    "evidence": "定着部の温度が上がらない"
+  },
+  {
+    "id": "k02",
+    "type": "keyword",
+    "question": "E-4013 が出た",
+    "doc": "product-error-codes.md",
+    "section": "定着と現像のエラー",
+    "evidence": "直ちに電源を切り、修理を依頼する"
+  },
+  {
+    "id": "k03",
+    "type": "keyword",
+    "question": "VPN-809",
+    "doc": "error-codes.md",
+    "section": "VPNのエラー",
+    "evidence": "自宅のルーターが接続を通していない"
+  },
+  {
+    "id": "k04",
+    "type": "keyword",
+    "question": "EXP-455 の意味は？",
+    "doc": "error-codes.md",
+    "section": "経費精算システムのエラー",
+    "evidence": "同じ領収書が二重に登録されている"
+  },
+  {
+    "id": "k05",
+    "type": "keyword",
+    "question": "FS-28",
+    "doc": "error-codes.md",
+    "section": "共有フォルダのエラー",
+    "evidence": "部署ごとの容量が満杯の状態"
+  },
+  {
+    "id": "k06",
+    "type": "keyword",
+    "question": "KX-200S の黒トナーの型番",
+    "doc": "kx-200s.md",
+    "section": "消耗品",
+    "evidence": "TN-20SK"
+  },
+  {
+    "id": "k07",
+    "type": "keyword",
+    "question": "KX-200 のドラムユニットの交換の目安",
+    "doc": "kx-200.md",
+    "section": "消耗品",
+    "evidence": "DR-20 | 約50,000枚"
+  },
+  {
+    "id": "k08",
+    "type": "keyword",
+    "question": "FX-20S の取り付け",
+    "doc": "kx-200s.md",
+    "section": "ファクスの追加",
+    "evidence": "背面のスロットに取り付ける"
+  },
+  {
+    "id": "k09",
+    "type": "keyword",
+    "question": "KX-500 の質量",
+    "doc": "kx-500.md",
+    "section": "主な仕様",
+    "evidence": "質量 | 110kg"
+  },
+  {
+    "id": "k10",
+    "type": "keyword",
+    "question": "SH-30C の裁断寸法",
+    "doc": "shredder.md",
+    "section": "2つの型の違い",
+    "evidence": "2×15mmの紙片"
+  },
+
+  {
+    "id": "c01",
+    "type": "conditional",
+    "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+    "doc": "annual-leave-contract.md",
+    "section": "契約社員の年次有給休暇",
+    "evidence": "入社日から6か月が経過した日に10日"
+  },
+  {
+    "id": "c02",
+    "type": "conditional",
+    "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+    "doc": "annual-leave.md",
+    "section": "付与日と付与日数",
+    "evidence": "入社日に10日の年次有給休暇を付与する"
+  },
+  {
+    "id": "c03",
+    "type": "conditional",
+    "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+    "doc": "annual-leave-contract.md",
+    "section": "パートタイム社員の付与日数",
+    "evidence": "3日 | 5日"
+  },
+  {
+    "id": "c04",
+    "type": "conditional",
+    "question": "パートが時間単位で有給を取ることはできる？",
+    "doc": "annual-leave-contract.md",
+    "section": "繰り越しと取得単位",
+    "evidence": "時間単位の取得はできない"
+  },
+  {
+    "id": "c05",
+    "type": "conditional",
+    "question": "契約社員が結婚するときの慶弔休暇は何日？",
+    "doc": "annual-leave-contract.md",
+    "section": "特別休暇の違い",
+    "evidence": "本人の結婚 | 3日"
+  },
+  {
+    "id": "c06",
+    "type": "conditional",
+    "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+    "doc": "travel-overseas.md",
+    "section": "日当",
+    "evidence": "北米、欧州 | 6,000円 | 7,000円"
+  },
+  {
+    "id": "c07",
+    "type": "conditional",
+    "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+    "doc": "travel-domestic.md",
+    "section": "日当",
+    "evidence": "日帰り | 1,500円"
+  },
+  {
+    "id": "c08",
+    "type": "conditional",
+    "question": "20万円の備品を買うには、誰の承認が必要？",
+    "doc": "purchasing.md",
+    "section": "金額ごとの承認者",
+    "evidence": "稟議 | 部長と経理部長"
+  },
+  {
+    "id": "c09",
+    "type": "conditional",
+    "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+    "doc": "absence-and-leave-of-absence.md",
+    "section": "傷病による休職",
+    "evidence": "1年以上5年未満 | 1年"
+  },
+  {
+    "id": "c10",
+    "type": "conditional",
+    "question": "今のルールで、リモートワークは週に何日まで？",
+    "doc": "remote-work.md",
+    "section": "利用できる日数",
+    "evidence": "リモートワークは週3日まで"
+  },
+
+  { "id": "u01", "type": "unanswerable", "question": "社員食堂の今週の献立は？" },
+  { "id": "u02", "type": "unanswerable", "question": "副業で得た収入の確定申告の方法は？" },
+  { "id": "u03", "type": "unanswerable", "question": "KX-800 の印刷速度は？" },
+  { "id": "u04", "type": "unanswerable", "question": "ペットの忌引き休暇は何日？" },
+  { "id": "u05", "type": "unanswerable", "question": "社内の駐輪場の利用料金はいくら？" }
+]

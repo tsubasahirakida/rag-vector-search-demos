@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "basics": "node basics.ts",
+    "similarity": "node similarity.ts",
+    "prefix": "node prefix.ts",
+    "truncate": "node truncate.ts"
+  }
+}
