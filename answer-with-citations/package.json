@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.ts",
+    "request": "node show-request.ts",
+    "ask": "node ask.ts",
+    "evaluate": "node evaluate-answers.ts"
+  }
+}

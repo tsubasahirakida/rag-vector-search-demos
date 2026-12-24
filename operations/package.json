@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-docs": "node prepare.ts",
+    "sync": "node run-sync.ts",
+    "change-docs": "node change.ts",
+    "versions": "node versions.ts",
+    "roles": "node roles.ts",
+    "injection": "node injection.ts",
+    "migrate": "node migrate.ts"
+  }
+}

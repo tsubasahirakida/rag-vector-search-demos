@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.ts",
+    "rewrite": "node rewrite-experiment.ts",
+    "follow-up": "node follow-up.ts",
+    "sizes": "node sizes.ts",
+    "contextualize": "node contextualize.ts",
+    "llm-queries": "node llm-queries.ts"
+  }
+}
