@@ -1,0 +1,3612 @@
+{
+  "見出しごと": [
+    {
+      "model": "e5-small",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": null,
+          "top": [
+            "remote-work.md > 出社日の調整と座席",
+            "work-hours.md > 休憩の取り方",
+            "work-hours.md > 時差出勤",
+            "travel-domestic.md > 前泊と後泊",
+            "work-hours.md > 勤務間インターバル"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 14,
+          "top": [
+            "absence-and-leave-of-absence.md > 欠勤の連絡と扱い",
+            "work-hours.md > 勤務間インターバル",
+            "onboarding.md > 相談先の一覧",
+            "travel-domestic.md > 前泊と後泊",
+            "annual-leave.md > 申請の手順"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 3,
+          "top": [
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 時間外労働の事前申請",
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 休憩の取り方",
+            "onboarding.md > 相談先の一覧"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 2,
+          "top": [
+            "special-leave.md > 夏季休暇",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": 5,
+          "top": [
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "entertainment.md > 展示会と説明会の配り物",
+            "annual-leave.md > 傷病と休暇",
+            "hr-records.md > 保存する情報と期間",
+            "special-leave.md > 慶弔の申請に必要な書類"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "remote-work.md > 労働時間と災害",
+            "travel-domestic.md > 私用を挟む場合",
+            "work-hours.md > 勤務間インターバル",
+            "travel-domestic.md > 前泊と後泊"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "glossary.md > 人事の言葉",
+            "payroll-hr.md > 控除の順序",
+            "remote-work.md > 対象者",
+            "childcare-family-care.md > 育児休業の期間と申し出"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "childcare-family-care.md > 介護休業",
+            "special-leave.md > ボランティアと骨髄の提供",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave.md > 傷病と休暇"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": 12,
+          "top": [
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "shredder.md > 使ってはいけないもの",
+            "devices.md > 持ち出しと保管",
+            "remote-work.md > 対象者",
+            "travel-overseas.md > 持ち出す端末とデータ"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 復帰の前後の手続き",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "devices.md > 退職と返却",
+            "error-codes.md > 問い合わせの前に試すこと",
+            "password.md > 多要素認証の登録"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 1,
+          "top": [
+            "expense-claim.md > 申請の締切と支払日",
+            "expense-claim.md > 仮払い",
+            "returns-exchange.md > 返金の処理",
+            "password.md > ロックされたとき",
+            "hr-records.md > 退職の手続き"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": null,
+          "top": [
+            "devices.md > 紛失と盗難",
+            "onboarding.md > 相談先の一覧",
+            "travel-domestic.md > 私用を挟む場合",
+            "work-hours.md > 勤務間インターバル",
+            "expense-claim.md > 上限と対象外"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 宿泊費の上限",
+            "travel-overseas.md > 宿泊費の上限",
+            "onboarding.md > 相談先の一覧",
+            "travel-domestic.md > 前泊と後泊",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 2,
+          "top": [
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 社外との会食",
+            "purchasing.md > 金額ごとの承認者",
+            "entertainment.md > 会食費の精算",
+            "entertainment.md > 招待を受けたとき"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 贈り物を贈る",
+            "entertainment.md > 展示会と説明会の配り物",
+            "returns-exchange.md > 特注品とまとめ買い",
+            "support-intake.md > 回答できないとき"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "security-incident.md > 最初の30分でやること",
+            "vpn.md > つながらないときの確認",
+            "devices.md > ソフトウェアの更新",
+            "error-codes.md > 問い合わせの前に試すこと"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "vpn.md > 自動の切断と再接続",
+            "kx-200.md > 廃棄と入れ替え",
+            "error-codes.md > 問い合わせの前に試すこと",
+            "support-intake.md > 回答できないとき"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": null,
+          "top": [
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "vpn.md > 利用の記録",
+            "kx-200.md > 廃棄と入れ替え",
+            "security-incident.md > 最初の30分でやること",
+            "devices.md > 持ち出しと保管"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "password.md > 電子メールやチャットで聞かれた場合",
+            "support-intake.md > 回答できないとき",
+            "product-error-codes.md > コードが消えないとき",
+            "security-incident.md > 最初の30分でやること"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "support-intake.md > 受付番号と引き継ぎ",
+            "support-intake.md > 記録の残し方",
+            "vpn.md > 問い合わせ先",
+            "software-request.md > 利用できる範囲"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 1,
+          "top": [
+            "shredder.md > 停止したときの対処",
+            "product-error-codes.md > コードが消えないとき",
+            "shredder.md > 異常の表示",
+            "kx-500.md > 大量印刷の前に確認すること",
+            "shredder.md > 手入れ"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 5,
+          "top": [
+            "support-intake.md > 電話で最初に聞くこと",
+            "security-incident.md > 最初の30分でやること",
+            "support-intake.md > 回答できないとき",
+            "password.md > ロックされたとき",
+            "support-intake.md > 緊急度の判定"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 1,
+          "top": [
+            "returns-exchange.md > 初期不良の交換",
+            "returns-exchange.md > 保証の期間",
+            "kx-200.md > 廃棄と入れ替え",
+            "returns-exchange.md > 輸送中の破損",
+            "returns-exchange.md > 保証の対象外"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "kx-200.md > 廃棄と入れ替え",
+            "office-facilities.md > 備品の貸し出し",
+            "remote-work-2024.md > 端末と通信の準備"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 2,
+          "top": [
+            "entertainment.md > 展示会と説明会の配り物",
+            "onboarding.md > 最初の1週間の過ごし方",
+            "remote-work.md > 出社日の調整と座席",
+            "remote-work-2024.md > 端末と通信の準備",
+            "remote-work.md > 申請と勤務の記録"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 1,
+          "top": [
+            "product-error-codes.md > 定着と現像のエラー",
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 給紙と読み取りのエラー",
+            "product-error-codes.md > 通信のエラー",
+            "onboarding.md > 相談先の一覧"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 1,
+          "top": [
+            "product-error-codes.md > 定着と現像のエラー",
+            "product-error-codes.md > 給紙と読み取りのエラー",
+            "product-error-codes.md > 通信のエラー",
+            "kx-200s.md > 主な仕様",
+            "kx-200s.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 1,
+          "top": [
+            "error-codes.md > VPNのエラー",
+            "vpn.md > つながらないときの確認",
+            "vpn.md > 接続中の制限",
+            "product-error-codes.md > 定着と現像のエラー",
+            "vpn.md > 問い合わせ先"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 経費精算システムのエラー",
+            "kx-200s.md > 主な仕様",
+            "shredder.md > 異常の表示",
+            "kx-200.md > 主な仕様",
+            "kx-500.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 共有フォルダのエラー",
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 異常の表示",
+            "kx-200s.md > 主な仕様",
+            "kx-200s.md > ファクスの追加"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "product-error-codes.md > 定着と現像のエラー",
+            "returns-exchange.md > お客様都合の返品",
+            "kx-500.md > 消耗品",
+            "kx-200.md > 製品の概要"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 4,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-500.md > 消耗品",
+            "product-error-codes.md > 定着と現像のエラー",
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 保守の契約"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 消耗品",
+            "product-error-codes.md > 定着と現像のエラー",
+            "kx-200.md > 消耗品",
+            "kx-500.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 8,
+          "top": [
+            "kx-500.md > 製品の概要",
+            "product-error-codes.md > コードの読み方",
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 製品の概要",
+            "product-error-codes.md > 定着と現像のエラー"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 廃棄の区分と記録",
+            "hr-records.md > 記録の廃棄",
+            "shredder.md > 設置の場所と電源",
+            "product-error-codes.md > 定着と現像のエラー"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave-contract.md > 特別休暇の違い"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave-contract.md > 給与の支払い方",
+            "remote-work.md > 対象者",
+            "remote-work-2024.md > 利用できる日数",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": 2,
+          "top": [
+            "remote-work.md > 対象者",
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "vpn.md > 利用できる人と端末"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 1,
+          "top": [
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "work-hours.md > 移動時間の扱い",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "payroll-hr.md > 時間外手当の割増率",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 見積もりの取り方",
+            "kx-200s.md > 消耗品",
+            "purchasing.md > 固定資産と備品の管理",
+            "office-facilities.md > 備品の貸し出し"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "annual-leave.md > 傷病と休暇",
+            "childcare-family-care.md > 介護休業"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 2,
+          "top": [
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work.md > 利用できる日数",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 申請の見直し",
+            "childcare-family-care.md > 育児と介護のための在宅勤務"
+          ]
+        }
+      ],
+      "example": 7,
+      "columnBytes": 1544,
+      "tableSize": "728 kB",
+      "top1": {
+        "min": 0.8009438034497011,
+        "max": 0.9239528273217845
+      },
+      "unanswerableTop1": {
+        "min": 0.8335166921819367,
+        "max": 0.8555819733267894
+      }
+    },
+    {
+      "model": "ruri-v3-30m",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": null,
+          "top": [
+            "work-hours.md > 時差出勤",
+            "absence-and-leave-of-absence.md > 遅刻と早退",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 出社日の調整",
+            "remote-work.md > 出社日の調整と座席"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 11,
+          "top": [
+            "special-leave.md > 特別休暇の申請の締切",
+            "manager-labor-guide.md > 時間外労働が多い部下への対応",
+            "manager-labor-guide.md > 退職の申し出を受けたとき",
+            "absence-and-leave-of-absence.md > 遅刻と早退",
+            "manager-labor-guide.md > 部下の有給休暇の扱い"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 1,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤",
+            "manager-labor-guide.md > 時間外労働が多い部下への対応",
+            "work-hours.md > 休憩の取り方",
+            "work-hours.md > 時間外労働の事前申請"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 3,
+          "top": [
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > リフレッシュ休暇",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "travel-domestic.md > 体調不良と事故",
+            "childcare-family-care.md > 介護休業",
+            "annual-leave.md > 傷病と休暇",
+            "absence-and-leave-of-absence.md > 欠勤の連絡と扱い"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "travel-domestic.md > 体調不良と事故",
+            "remote-work.md > 労働時間と災害",
+            "absence-and-leave-of-absence.md > 欠勤の連絡と扱い",
+            "remote-work-2024.md > 出社日の調整"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "payroll-hr.md > 給与の締めと支払い",
+            "childcare-family-care.md > 復帰の前後の手続き",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "payroll-hr.md > 手当の一覧"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "special-leave.md > 看護・通院のための休暇",
+            "special-leave.md > 慶弔休暇の日数",
+            "annual-leave.md > 傷病と休暇"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": null,
+          "top": [
+            "devices.md > 持ち出しと保管",
+            "remote-work.md > 労働時間と災害",
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "remote-work-2024.md > 労働時間の扱い",
+            "shredder.md > 使ってはいけないもの"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 2,
+          "top": [
+            "travel-domestic.md > 体調不良と事故",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "devices.md > 退職と返却",
+            "manager-labor-guide.md > 退職の申し出を受けたとき",
+            "travel-overseas.md > 保険と健康"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 2,
+          "top": [
+            "payroll-hr.md > 給与の締めと支払い",
+            "expense-claim.md > 申請の締切と支払日",
+            "hr-records.md > 退職の手続き",
+            "expense-claim.md > 仮払い",
+            "returns-exchange.md > 返金の処理"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": null,
+          "top": [
+            "expense-claim.md > 仮払い",
+            "entertainment.md > 贈り物を受け取る",
+            "work-hours.md > 移動時間の扱い",
+            "devices.md > 持ち出しと保管",
+            "travel-domestic.md > 体調不良と事故"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 2,
+          "top": [
+            "travel-domestic.md > 長期の出張",
+            "travel-domestic.md > 宿泊費の上限",
+            "travel-overseas.md > 宿泊費の上限",
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "travel-domestic.md > 日当"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 社外との会食",
+            "entertainment.md > 会食費の精算",
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 記録と監査",
+            "entertainment.md > 贈り物を受け取る"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "entertainment.md > 展示会と説明会の配り物",
+            "entertainment.md > 贈り物を贈る",
+            "returns-exchange.md > 輸送中の破損"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "devices.md > 紛失と盗難",
+            "error-codes.md > 問い合わせの前に試すこと",
+            "support-intake.md > 電話で最初に聞くこと",
+            "devices.md > 故障"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "vpn.md > 自動の切断と再接続",
+            "error-codes.md > 問い合わせの前に試すこと",
+            "error-codes.md > 認証のエラー",
+            "product-error-codes.md > コードが消えないとき"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": 3,
+          "top": [
+            "devices.md > 持ち出しと保管",
+            "devices.md > 退職と返却",
+            "devices.md > 紛失と盗難",
+            "vpn.md > 紛失や不審な通知",
+            "returns-exchange.md > 廃棄する製品の引き取り"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "support-intake.md > 電子メールとウェブの返信",
+            "hr-records.md > 本人からの開示の請求",
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "returns-exchange.md > 交換を断る場合の伝え方"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "support-intake.md > 受付番号と引き継ぎ",
+            "software-request.md > 利用できる範囲",
+            "support-intake.md > 記録の残し方",
+            "hr-records.md > 個人番号を扱う手順"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 5,
+          "top": [
+            "kx-500.md > 紙づまりの対処",
+            "kx-200.md > 日常の手入れ",
+            "kx-200s.md > 日常の手入れ",
+            "kx-200.md > 用紙の扱い",
+            "shredder.md > 停止したときの対処"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 2,
+          "top": [
+            "returns-exchange.md > お客様都合の返品",
+            "support-intake.md > 緊急度の判定",
+            "support-intake.md > 苦情の扱い",
+            "travel-domestic.md > 体調不良と事故",
+            "support-intake.md > 記録の残し方"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 8,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "returns-exchange.md > 返金の処理",
+            "returns-exchange.md > お客様都合の返品",
+            "returns-exchange.md > 交換を断る場合の伝え方"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "support-intake.md > 本人の確認",
+            "devices.md > 故障",
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "returns-exchange.md > 交換を断る場合の伝え方"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 1,
+          "top": [
+            "onboarding.md > 最初の1週間の過ごし方",
+            "entertainment.md > 贈り物を受け取る",
+            "hr-records.md > 入社の手続き",
+            "onboarding.md > 提出する書類",
+            "manager-labor-guide.md > 入社した部下の受け入れ"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 19,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "kx-200.md > 設置の条件",
+            "product-error-codes.md > コードの読み方",
+            "shredder.md > 設置の場所と電源",
+            "kx-200.md > 製品の概要"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 8,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "kx-200s.md > ファクスの追加",
+            "product-error-codes.md > 電源と基板のエラー",
+            "kx-200.md > 設置の条件",
+            "product-error-codes.md > コードの読み方"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 1,
+          "top": [
+            "error-codes.md > VPNのエラー",
+            "vpn.md > 利用できる人と端末",
+            "vpn.md > 障害とメンテナンス",
+            "vpn.md > 問い合わせ先",
+            "vpn.md > 接続の手順"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": null,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > コードの読み方",
+            "error-codes.md > 共有フォルダのエラー",
+            "travel-domestic.md > 精算の期限",
+            "kx-200s.md > ファクスの追加"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 共有フォルダのエラー",
+            "kx-200s.md > ファクスの追加",
+            "devices.md > 故障",
+            "remote-work.md > 出社日の調整と座席",
+            "kx-200s.md > 設置の条件"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 2,
+          "top": [
+            "returns-exchange.md > お客様都合の返品",
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 製品の概要",
+            "kx-200s.md > 製品の概要",
+            "kx-200s.md > 保守の契約"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 7,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200s.md > 保守の契約",
+            "returns-exchange.md > お客様都合の返品",
+            "kx-500.md > 消耗品",
+            "kx-200s.md > 紙づまりの対処"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "shredder.md > 設置の場所と電源",
+            "kx-200.md > 設置の条件",
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "kx-200s.md > 設置の条件"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 15,
+          "top": [
+            "product-error-codes.md > コードの読み方",
+            "kx-500.md > 製品の概要",
+            "kx-200.md > 製品の概要",
+            "kx-200s.md > 製品の概要",
+            "kx-200s.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 設置の場所と電源",
+            "shredder.md > 廃棄の区分と記録",
+            "hr-records.md > 記録の廃棄",
+            "kx-200s.md > 主な仕様"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 夏季休暇"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > リフレッシュ休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 夏季休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": null,
+          "top": [
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave.md > 傷病と休暇",
+            "annual-leave-contract.md > 給与の支払い方",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 契約社員の年次有給休暇"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 2,
+          "top": [
+            "travel-overseas.md > 申請と承認",
+            "travel-overseas.md > 日当",
+            "travel-overseas.md > 帰国後の手続き",
+            "manager-labor-guide.md > 部下の有給休暇の扱い",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "travel-domestic.md > 出張の定義と申請",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 固定資産と備品の管理",
+            "expense-claim.md > 上限と対象外",
+            "purchasing.md > 見積もりの取り方",
+            "purchasing.md > 消耗品の定期注文"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "absence-and-leave-of-absence.md > 休職中の連絡",
+            "annual-leave.md > 傷病と休暇",
+            "absence-and-leave-of-absence.md > 復職の手続き"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 3,
+          "top": [
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work.md > 利用できる日数",
+            "remote-work.md > 労働時間と災害",
+            "remote-work-2024.md > 対象者"
+          ]
+        }
+      ],
+      "example": 8,
+      "columnBytes": 1032,
+      "tableSize": "552 kB",
+      "top1": {
+        "min": 0.8076715331860702,
+        "max": 0.9318715171507903
+      },
+      "unanswerableTop1": {
+        "min": 0.8418163061141968,
+        "max": 0.885838196973592
+      }
+    },
+    {
+      "model": "embeddinggemma-2",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": 7,
+          "top": [
+            "remote-work.md > 申請と勤務の記録",
+            "remote-work.md > 出社日の調整と座席",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 勤務間インターバル",
+            "childcare-family-care.md > 短時間勤務"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 7,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > フレックスタイム制",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 休憩の取り方",
+            "glossary.md > 勤務の言葉"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 1,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤",
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 時間外労働の事前申請",
+            "remote-work.md > 申請と勤務の記録"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 繰り越しと時効",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > リフレッシュ休暇",
+            "remote-work.md > 利用できる日数",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": null,
+          "top": [
+            "entertainment.md > 展示会と説明会の配り物",
+            "special-leave.md > 慶弔休暇の日数",
+            "hr-records.md > 保存する情報と期間",
+            "remote-work.md > 労働時間と災害",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "remote-work.md > 労働時間と災害",
+            "remote-work.md > 勤務場所",
+            "remote-work.md > 申請と勤務の記録",
+            "remote-work.md > 費用と手当"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 時間外労働の制限",
+            "absence-and-leave-of-absence.md > 欠勤と評価・賞与への影響"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "childcare-family-care.md > 介護休業",
+            "special-leave.md > 看護・通院のための休暇",
+            "childcare-family-care.md > 育児と介護のための在宅勤務",
+            "absence-and-leave-of-absence.md > 自己都合の休職"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": 1,
+          "top": [
+            "remote-work.md > 勤務場所",
+            "remote-work-2024.md > 勤務場所",
+            "remote-work.md > 対象者",
+            "remote-work-2024.md > 対象者",
+            "vpn.md > 自動の切断と再接続"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 4,
+          "top": [
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "devices.md > 退職と返却",
+            "travel-domestic.md > 体調不良と事故",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "travel-overseas.md > 帰国後の手続き"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 3,
+          "top": [
+            "returns-exchange.md > 返金の処理",
+            "expense-claim.md > 仮払い",
+            "expense-claim.md > 申請の締切と支払日",
+            "glossary.md > 会計の言葉",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": 4,
+          "top": [
+            "devices.md > 持ち出しと保管",
+            "expense-claim.md > 上限と対象外",
+            "office-facilities.md > 事故と違反",
+            "expense-claim.md > 交通費の精算",
+            "remote-work.md > 費用と手当"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 5,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "travel-overseas.md > 宿泊費の上限",
+            "travel-domestic.md > 私用を挟む場合",
+            "travel-domestic.md > 宿泊費の上限"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 社外との会食",
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 招待を受けたとき",
+            "entertainment.md > 公務員と公的機関の相手",
+            "purchasing.md > 金額ごとの承認者"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 贈り物を贈る",
+            "entertainment.md > 招待を受けたとき",
+            "entertainment.md > 公務員と公的機関の相手",
+            "entertainment.md > 展示会と説明会の配り物"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "security-incident.md > 最初の30分でやること",
+            "password.md > 多要素認証の登録",
+            "hr-records.md > 社外への提供",
+            "vpn.md > つながらないときの確認"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "vpn.md > 自動の切断と再接続",
+            "error-codes.md > 認証のエラー",
+            "work-hours.md > 打刻と修正",
+            "password.md > 電子メールやチャットで聞かれた場合"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": 7,
+          "top": [
+            "devices.md > 持ち出しと保管",
+            "security-incident.md > 最初の30分でやること",
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "travel-overseas.md > 持ち出す端末とデータ",
+            "kx-500.md > 大量印刷の前に確認すること"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "software-request.md > 無断利用が分かった場合",
+            "security-incident.md > 事故の種類",
+            "support-intake.md > 回答できないとき",
+            "password.md > 電子メールやチャットで聞かれた場合"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "software-request.md > 利用できる範囲",
+            "support-intake.md > 回答できないとき",
+            "support-intake.md > 記録の残し方",
+            "vpn.md > 問い合わせ先"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 1,
+          "top": [
+            "shredder.md > 停止したときの対処",
+            "kx-500.md > 紙づまりの対処",
+            "shredder.md > 異常の表示",
+            "vpn.md > 自動の切断と再接続",
+            "kx-200.md > 省エネの設定"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 1,
+          "top": [
+            "support-intake.md > 緊急度の判定",
+            "security-incident.md > 最初の30分でやること",
+            "support-intake.md > 電話で最初に聞くこと",
+            "devices.md > 紛失と盗難",
+            "shredder.md > 停止したときの対処"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 6,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "purchasing.md > 契約を伴う購入",
+            "product-error-codes.md > エラーの履歴の確認",
+            "returns-exchange.md > 特注品とまとめ買い"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "devices.md > 故障",
+            "repair-flow.md > 訪問修理の流れ",
+            "office-facilities.md > 備品の貸し出し",
+            "devices.md > 貸与する端末"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 1,
+          "top": [
+            "onboarding.md > 最初の1週間の過ごし方",
+            "hr-records.md > 入社の手続き",
+            "entertainment.md > 展示会と説明会の配り物",
+            "manager-labor-guide.md > 入社した部下の受け入れ",
+            "office-facilities.md > 来客の受け入れ"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 2,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 定着と現像のエラー",
+            "product-error-codes.md > 通信のエラー",
+            "product-error-codes.md > コードの読み方",
+            "product-error-codes.md > 電源と基板のエラー"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 3,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 電源と基板のエラー",
+            "product-error-codes.md > 定着と現像のエラー",
+            "error-codes.md > 経費精算システムのエラー",
+            "product-error-codes.md > 給紙と読み取りのエラー"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 1,
+          "top": [
+            "error-codes.md > VPNのエラー",
+            "vpn.md > 接続の手順",
+            "vpn.md > 問い合わせ先",
+            "vpn.md > 接続中の制限",
+            "vpn.md > つながらないときの確認"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 経費精算システムのエラー",
+            "product-error-codes.md > コードの読み方",
+            "error-codes.md > 複合機の番号との違い",
+            "glossary.md > 略語",
+            "glossary.md > 勤務の言葉"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 共有フォルダのエラー",
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 主な仕様",
+            "manager-labor-guide.md > 時間外労働が多い部下への対応",
+            "kx-200.md > 主な仕様"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200s.md > 製品の概要",
+            "kx-200.md > 製品の概要",
+            "returns-exchange.md > お客様都合の返品",
+            "kx-200.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 5,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200s.md > 保守の契約",
+            "kx-200.md > 製品の概要",
+            "kx-500.md > 消耗品",
+            "kx-200.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 製品の概要",
+            "kx-200s.md > 主な仕様",
+            "shredder.md > 設置の場所と電源",
+            "kx-200s.md > 省エネの設定"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 8,
+          "top": [
+            "kx-500.md > 製品の概要",
+            "kx-200.md > 製品の概要",
+            "product-error-codes.md > コードの読み方",
+            "kx-200s.md > 製品の概要",
+            "kx-200s.md > 保守の契約"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 廃棄の区分と記録",
+            "shredder.md > 設置の場所と電源",
+            "hr-records.md > 記録の廃棄",
+            "kx-500.md > 主な仕様"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave-contract.md > パートタイム社員の付与日数"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "special-leave.md > 夏季休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "special-leave.md > 慶弔休暇の日数"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "work-hours.md > 適用範囲と標準の勤務時間",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": 2,
+          "top": [
+            "annual-leave.md > 取得の単位",
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "work-hours.md > 適用範囲と標準の勤務時間",
+            "work-hours.md > 休憩の取り方"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 2,
+          "top": [
+            "special-leave.md > 慶弔休暇の日数",
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 契約社員の年次有給休暇"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 1,
+          "top": [
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 日当",
+            "travel-overseas.md > 申請と承認",
+            "travel-overseas.md > 帰国後の手続き",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-overseas.md > 日当",
+            "special-leave.md > 裁判員・検診",
+            "travel-domestic.md > 私用を挟む場合",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 発注と検収",
+            "purchasing.md > 予算の確認",
+            "purchasing.md > 契約を伴う購入",
+            "purchasing.md > 見積もりの取り方"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "special-leave.md > 看護・通院のための休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 1,
+          "top": [
+            "remote-work.md > 利用できる日数",
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 申請の見直し",
+            "remote-work.md > 労働時間と災害"
+          ]
+        }
+      ],
+      "example": 4,
+      "columnBytes": 3076,
+      "tableSize": "1440 kB",
+      "top1": {
+        "min": 0.6798615420236707,
+        "max": 0.8706355375191774
+      },
+      "unanswerableTop1": {
+        "min": 0.6825578822992342,
+        "max": 0.7630383796027234
+      }
+    }
+  ],
+  "見出しごと + 文書の題": [
+    {
+      "model": "e5-small",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": null,
+          "top": [
+            "remote-work.md > 出社日の調整と座席",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 休憩の取り方",
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 適用範囲と標準の勤務時間"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 7,
+          "top": [
+            "absence-and-leave-of-absence.md > 欠勤の連絡と扱い",
+            "work-hours.md > 勤務間インターバル",
+            "onboarding.md > 相談先の一覧",
+            "work-hours.md > 時差出勤",
+            "manager-labor-guide.md > 体調とハラスメントの兆し"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 4,
+          "top": [
+            "work-hours.md > 時間外労働の事前申請",
+            "childcare-family-care.md > 短時間勤務",
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 繰り越しと時効",
+            "special-leave.md > 夏季休暇",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": 2,
+          "top": [
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "entertainment.md > 展示会と説明会の配り物",
+            "special-leave.md > 慶弔休暇の日数",
+            "onboarding.md > 相談先の一覧"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 勤務間インターバル",
+            "travel-domestic.md > 私用を挟む場合",
+            "absence-and-leave-of-absence.md > 遅刻と早退"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "childcare-family-care.md > 時間外労働の制限",
+            "payroll-hr.md > 控除の順序",
+            "onboarding.md > 相談先の一覧",
+            "childcare-family-care.md > 介護休業"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "special-leave.md > ボランティアと骨髄の提供",
+            "childcare-family-care.md > 育児と介護のための在宅勤務"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": 13,
+          "top": [
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "devices.md > 持ち出しと保管",
+            "remote-work-2024.md > 端末と通信の準備",
+            "onboarding.md > 相談先の一覧",
+            "remote-work.md > セキュリティ"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 復帰の前後の手続き",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "devices.md > 退職と返却",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "onboarding.md > 相談先の一覧"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 2,
+          "top": [
+            "expense-claim.md > 仮払い",
+            "expense-claim.md > 申請の締切と支払日",
+            "travel-domestic.md > 前泊と後泊",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "returns-exchange.md > 返金の処理"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": null,
+          "top": [
+            "onboarding.md > 相談先の一覧",
+            "office-facilities.md > 郵便と宅配の受け取り",
+            "devices.md > 紛失と盗難",
+            "work-hours.md > 勤務間インターバル",
+            "office-facilities.md > 来客の受け入れ"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 宿泊費の上限",
+            "travel-overseas.md > 宿泊費の上限",
+            "onboarding.md > 相談先の一覧",
+            "travel-domestic.md > 前泊と後泊",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 2,
+          "top": [
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 社外との会食",
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 展示会と説明会の配り物",
+            "entertainment.md > 贈り物を贈る"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 展示会と説明会の配り物",
+            "entertainment.md > 贈り物を贈る",
+            "purchasing.md > 固定資産と備品の管理",
+            "purchasing.md > 金額ごとの承認者"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "devices.md > ソフトウェアの更新",
+            "devices.md > 故障",
+            "support-intake.md > 電話で最初に聞くこと",
+            "support-intake.md > 回答できないとき"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "vpn.md > 自動の切断と再接続",
+            "returns-exchange.md > 初期不良の交換",
+            "support-intake.md > 回答できないとき",
+            "product-error-codes.md > コードが消えないとき"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": 19,
+          "top": [
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "remote-work-2024.md > 端末と通信の準備",
+            "office-facilities.md > 備品の貸し出し",
+            "devices.md > 持ち出しと保管",
+            "remote-work.md > セキュリティ"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "support-intake.md > 回答できないとき",
+            "password.md > 電子メールやチャットで聞かれた場合",
+            "returns-exchange.md > 交換を断る場合の伝え方",
+            "hr-records.md > 本人からの開示の請求"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "support-intake.md > 記録の残し方",
+            "software-request.md > 承認の見直し",
+            "support-intake.md > 回答できないとき",
+            "support-intake.md > 受付番号と引き継ぎ"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 1,
+          "top": [
+            "shredder.md > 停止したときの対処",
+            "product-error-codes.md > コードが消えないとき",
+            "kx-500.md > 大量印刷の前に確認すること",
+            "onboarding.md > 相談先の一覧",
+            "kx-200.md > 日常の手入れ"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 2,
+          "top": [
+            "support-intake.md > 回答できないとき",
+            "support-intake.md > 緊急度の判定",
+            "support-intake.md > 電話で最初に聞くこと",
+            "password.md > ロックされたとき",
+            "devices.md > 紛失と盗難"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 1,
+          "top": [
+            "returns-exchange.md > 初期不良の交換",
+            "returns-exchange.md > 輸送中の破損",
+            "returns-exchange.md > 保証の対象外",
+            "returns-exchange.md > 保証の期間",
+            "purchasing.md > 契約を伴う購入"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "devices.md > 故障",
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "returns-exchange.md > 初期不良の交換",
+            "repair-flow.md > 訪問の安全"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 2,
+          "top": [
+            "entertainment.md > 展示会と説明会の配り物",
+            "onboarding.md > 最初の1週間の過ごし方",
+            "office-facilities.md > 来客の受け入れ",
+            "remote-work.md > 出社日の調整と座席",
+            "purchasing.md > 消耗品の定期注文"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 2,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 定着と現像のエラー",
+            "onboarding.md > 相談先の一覧",
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 主な仕様"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 1,
+          "top": [
+            "product-error-codes.md > 定着と現像のエラー",
+            "onboarding.md > 相談先の一覧",
+            "kx-200s.md > 消耗品",
+            "kx-200s.md > 主な仕様",
+            "kx-200.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 1,
+          "top": [
+            "error-codes.md > VPNのエラー",
+            "vpn.md > つながらないときの確認",
+            "vpn.md > 接続中の制限",
+            "vpn.md > 自動の切断と再接続",
+            "vpn.md > 障害とメンテナンス"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 経費精算システムのエラー",
+            "kx-500.md > 消耗品",
+            "onboarding.md > 相談先の一覧",
+            "returns-exchange.md > 保証の対象外",
+            "kx-500.md > 製品の概要"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 3,
+          "top": [
+            "shredder.md > 異常の表示",
+            "shredder.md > 2つの型の違い",
+            "error-codes.md > 共有フォルダのエラー",
+            "onboarding.md > 相談先の一覧",
+            "kx-200s.md > ファクスの追加"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 消耗品",
+            "kx-500.md > 消耗品",
+            "kx-200s.md > 主な仕様",
+            "returns-exchange.md > お客様都合の返品"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 1,
+          "top": [
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 消耗品",
+            "kx-500.md > 消耗品",
+            "kx-200s.md > 紙づまりの対処",
+            "returns-exchange.md > お客様都合の返品"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 主な仕様",
+            "kx-200s.md > 省エネの設定"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 1,
+          "top": [
+            "kx-500.md > 主な仕様",
+            "kx-500.md > 消耗品",
+            "kx-500.md > 製品の概要",
+            "kx-200.md > 主な仕様",
+            "kx-500.md > 用紙の種類の設定"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 異常の表示",
+            "shredder.md > 廃棄の区分と記録",
+            "shredder.md > 使ってはいけないもの",
+            "shredder.md > 設置の場所と電源"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave-contract.md > 給与の支払い方",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave.md > 繰り越しと時効"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 2,
+          "top": [
+            "annual-leave-contract.md > 給与の支払い方",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "childcare-family-care.md > 短時間勤務",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave-contract.md > 契約社員の年次有給休暇"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave-contract.md > 給与の支払い方",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 取得の単位"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 繰り越しと取得単位"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 1,
+          "top": [
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "work-hours.md > 移動時間の扱い",
+            "travel-domestic.md > 私用を挟む場合"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 長期の出張",
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 私用を挟む場合",
+            "travel-domestic.md > 出張の定義と申請"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 固定資産と備品の管理",
+            "purchasing.md > 見積もりの取り方",
+            "purchasing.md > 消耗品の定期注文",
+            "returns-exchange.md > お客様都合の返品"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "annual-leave.md > 傷病と休暇",
+            "special-leave.md > 看護・通院のための休暇"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 2,
+          "top": [
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work.md > 利用できる日数",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 申請の見直し",
+            "remote-work-2024.md > 端末と通信の準備"
+          ]
+        }
+      ],
+      "example": 1,
+      "columnBytes": 1544,
+      "tableSize": "744 kB",
+      "top1": {
+        "min": 0.8061388250506982,
+        "max": 0.9216471355592956
+      },
+      "unanswerableTop1": {
+        "min": 0.8300254839674059,
+        "max": 0.8726494615913969
+      }
+    },
+    {
+      "model": "ruri-v3-30m",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": 7,
+          "top": [
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 打刻と修正",
+            "work-hours.md > 休憩の取り方",
+            "work-hours.md > 時間外労働の事前申請"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 5,
+          "top": [
+            "manager-labor-guide.md > 時間外労働が多い部下への対応",
+            "manager-labor-guide.md > 退職の申し出を受けたとき",
+            "manager-labor-guide.md > 部下の有給休暇の扱い",
+            "special-leave.md > 特別休暇の申請の締切",
+            "work-hours.md > 時間外労働の事前申請"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 1,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 時間外労働の事前申請",
+            "work-hours.md > 打刻と修正",
+            "work-hours.md > 休憩の取り方"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 繰り越しと時効",
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > 災害と公共交通機関の停止",
+            "special-leave.md > リフレッシュ休暇",
+            "annual-leave.md > 退職時の扱い"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 慶弔休暇の日数",
+            "absence-and-leave-of-absence.md > 休職中の連絡",
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "entertainment.md > 贈り物を贈る"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "absence-and-leave-of-absence.md > 産業医と相談の窓口",
+            "absence-and-leave-of-absence.md > 遅刻と早退",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "absence-and-leave-of-absence.md > 傷病による休職"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "childcare-family-care.md > 復帰の前後の手続き",
+            "travel-domestic.md > 体調不良と事故"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "childcare-family-care.md > 介護休業",
+            "special-leave.md > 看護・通院のための休暇",
+            "special-leave.md > 慶弔休暇の日数",
+            "childcare-family-care.md > 育児休業の期間と申し出"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": null,
+          "top": [
+            "work-hours.md > 打刻と修正",
+            "remote-work-2024.md > 利用の停止",
+            "remote-work-2024.md > セキュリティ",
+            "shredder.md > 使ってはいけないもの",
+            "devices.md > 持ち出しと保管"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 2,
+          "top": [
+            "travel-domestic.md > 体調不良と事故",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "onboarding.md > 相談先の一覧",
+            "onboarding.md > 提出する書類"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 1,
+          "top": [
+            "expense-claim.md > 申請の締切と支払日",
+            "expense-claim.md > 差し戻しの多い理由",
+            "expense-claim.md > 仮払い",
+            "expense-claim.md > 上限と対象外",
+            "expense-claim.md > 電子の領収書と保存"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": 20,
+          "top": [
+            "office-facilities.md > 事故と違反",
+            "office-facilities.md > 郵便と宅配の受け取り",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "travel-domestic.md > 体調不良と事故",
+            "special-leave.md > 災害と公共交通機関の停止"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 2,
+          "top": [
+            "travel-domestic.md > 体調不良と事故",
+            "travel-domestic.md > 宿泊費の上限",
+            "travel-domestic.md > 長期の出張",
+            "travel-domestic.md > 前泊と後泊",
+            "travel-domestic.md > 日当"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 社外との会食",
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 会食費の精算",
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 贈り物を贈る"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 展示会と説明会の配り物",
+            "entertainment.md > 贈り物を贈る",
+            "entertainment.md > 社外との会食",
+            "returns-exchange.md > 廃棄する製品の引き取り"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "devices.md > 紛失と盗難",
+            "security-incident.md > 事故の種類",
+            "devices.md > 貸与品の一覧と年次の確認",
+            "error-codes.md > 問い合わせの前に試すこと"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "error-codes.md > 認証のエラー",
+            "vpn.md > 自動の切断と再接続",
+            "security-incident.md > 最初の30分でやること",
+            "product-error-codes.md > コードが消えないとき"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": 3,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "devices.md > 持ち出しと保管",
+            "devices.md > 紛失と盗難",
+            "devices.md > 退職と返却",
+            "repair-flow.md > 代替機の貸し出し"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "support-intake.md > 電子メールとウェブの返信",
+            "support-intake.md > 苦情の扱い",
+            "support-intake.md > 記録の残し方",
+            "support-intake.md > 回答できないとき"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "software-request.md > 無断利用が分かった場合",
+            "software-request.md > 利用できる範囲",
+            "hr-records.md > 個人番号を扱う手順",
+            "software-request.md > 承認の見直し"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 1,
+          "top": [
+            "shredder.md > 停止したときの対処",
+            "shredder.md > 異常の表示",
+            "kx-500.md > 紙づまりの対処",
+            "shredder.md > 手入れ",
+            "shredder.md > 設置の場所と電源"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 2,
+          "top": [
+            "kx-500.md > 紙づまりの対処",
+            "support-intake.md > 緊急度の判定",
+            "kx-200s.md > 紙づまりの対処",
+            "kx-200s.md > 設置の条件",
+            "kx-200.md > 日常の手入れ"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 8,
+          "top": [
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "returns-exchange.md > 特注品とまとめ買い",
+            "returns-exchange.md > 輸送中の破損",
+            "returns-exchange.md > 交換を断る場合の伝え方",
+            "returns-exchange.md > 返金の処理"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "repair-flow.md > 部品の在庫の持ち方",
+            "devices.md > 故障",
+            "repair-flow.md > 訪問の安全",
+            "repair-flow.md > 訪問修理の流れ"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 2,
+          "top": [
+            "onboarding.md > 提出する書類",
+            "onboarding.md > 最初の1週間の過ごし方",
+            "onboarding.md > 試用期間と面談",
+            "onboarding.md > 相談先の一覧",
+            "office-facilities.md > 郵便と宅配の受け取り"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 12,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > コードの読み方",
+            "product-error-codes.md > 電源と基板のエラー",
+            "shredder.md > 異常の表示",
+            "shredder.md > 設置の場所と電源"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 7,
+          "top": [
+            "product-error-codes.md > 電源と基板のエラー",
+            "product-error-codes.md > コードの読み方",
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "error-codes.md > 問い合わせの前に試すこと",
+            "shredder.md > 異常の表示"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 4,
+          "top": [
+            "vpn.md > 利用できる人と端末",
+            "vpn.md > 接続の手順",
+            "vpn.md > 利用の記録",
+            "error-codes.md > VPNのエラー",
+            "vpn.md > つながらないときの確認"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": null,
+          "top": [
+            "product-error-codes.md > コードの読み方",
+            "support-intake.md > 緊急度の判定",
+            "glossary.md > 製品と保守の言葉",
+            "kx-500.md > 紙づまりの対処",
+            "product-error-codes.md > 修理を依頼するときに伝えること"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 共有フォルダのエラー",
+            "kx-200s.md > 設置の条件",
+            "glossary.md > 略語",
+            "kx-200.md > 設置の条件",
+            "special-leave.md > 災害と公共交通機関の停止"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 主な仕様",
+            "kx-200.md > 主な仕様",
+            "kx-200.md > 設置の条件"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 2,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 消耗品",
+            "kx-500.md > 消耗品",
+            "kx-200.md > 設置の条件",
+            "kx-200s.md > 保守の契約"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 設置の条件",
+            "kx-500.md > 搬入と設置",
+            "repair-flow.md > 訪問の安全",
+            "kx-200s.md > 紙づまりの対処"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 2,
+          "top": [
+            "kx-500.md > 搬入と設置",
+            "kx-500.md > 主な仕様",
+            "kx-200s.md > 設置の条件",
+            "kx-500.md > 消耗品",
+            "kx-500.md > 用紙の種類の設定"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 使ってはいけないもの",
+            "shredder.md > 設置の場所と電源",
+            "shredder.md > 廃棄の区分と記録",
+            "shredder.md > 異常の表示"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "special-leave.md > 夏季休暇",
+            "special-leave.md > リフレッシュ休暇",
+            "annual-leave.md > 年5日の取得義務",
+            "annual-leave.md > 計画的付与"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 2,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 年5日の取得義務",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave.md > 取得の単位"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": 7,
+          "top": [
+            "annual-leave.md > 取得の単位",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 年5日の取得義務",
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave.md > 出張や研修と重なる場合"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 2,
+          "top": [
+            "special-leave.md > 慶弔休暇の日数",
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 契約社員の年次有給休暇"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 1,
+          "top": [
+            "travel-overseas.md > 日当",
+            "annual-leave.md > 出張や研修と重なる場合",
+            "travel-domestic.md > 体調不良と事故",
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 出張の定義と申請"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 私用を挟む場合",
+            "travel-domestic.md > 体調不良と事故",
+            "travel-domestic.md > 長期の出張",
+            "travel-overseas.md > 日当"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 固定資産と備品の管理",
+            "purchasing.md > 発注と検収",
+            "purchasing.md > 予算の確認",
+            "purchasing.md > 消耗品の定期注文"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "absence-and-leave-of-absence.md > 産業医と相談の窓口",
+            "absence-and-leave-of-absence.md > 休職中の連絡"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 1,
+          "top": [
+            "remote-work.md > 利用できる日数",
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work.md > 出社日の調整と座席",
+            "remote-work.md > 対象者"
+          ]
+        }
+      ],
+      "example": 2,
+      "columnBytes": 1032,
+      "tableSize": "560 kB",
+      "top1": {
+        "min": 0.7796768212703735,
+        "max": 0.9247191779064434
+      },
+      "unanswerableTop1": {
+        "min": 0.8217366231522946,
+        "max": 0.8925880863701289
+      }
+    },
+    {
+      "model": "embeddinggemma-2",
+      "results": [
+        {
+          "id": "p01",
+          "type": "paraphrase",
+          "question": "朝の始まる時間を自分でずらせる働き方では、必ず席にいないといけないのは何時から何時まで？",
+          "rank": 7,
+          "top": [
+            "remote-work.md > 出社日の調整と座席",
+            "work-hours.md > 時差出勤",
+            "remote-work.md > 申請と勤務の記録",
+            "work-hours.md > 勤務間インターバル",
+            "remote-work-2024.md > 労働時間の扱い"
+          ]
+        },
+        {
+          "id": "p02",
+          "type": "paraphrase",
+          "question": "残業するには、どのタイミングまでに断りを入れればいい？",
+          "rank": 4,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 打刻と修正",
+            "work-hours.md > 時間外労働の事前申請",
+            "work-hours.md > フレックスタイム制"
+          ]
+        },
+        {
+          "id": "p03",
+          "type": "paraphrase",
+          "question": "夜遅くまで対応した次の日は、何時から働き始めてよい？",
+          "rank": 1,
+          "top": [
+            "work-hours.md > 勤務間インターバル",
+            "work-hours.md > 時差出勤",
+            "work-hours.md > 時間外労働の事前申請",
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 休憩の取り方"
+          ]
+        },
+        {
+          "id": "p04",
+          "type": "paraphrase",
+          "question": "正社員が使い切れなかった休みは、いつ消えてしまう？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 繰り越しと時効",
+            "annual-leave.md > 出張や研修と重なる場合",
+            "special-leave.md > 慶弔休暇の日数",
+            "special-leave.md > 夏季休暇",
+            "work-hours.md > 勤務間インターバル"
+          ]
+        },
+        {
+          "id": "p05",
+          "type": "paraphrase",
+          "question": "身内が亡くなって会社を休むとき、何か見せるものは要る？",
+          "rank": null,
+          "top": [
+            "entertainment.md > 展示会と説明会の配り物",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "absence-and-leave-of-absence.md > 休職中の連絡",
+            "special-leave.md > 慶弔休暇の日数",
+            "annual-leave.md > 退職時の扱い"
+          ]
+        },
+        {
+          "id": "p06",
+          "type": "paraphrase",
+          "question": "電車が止まって会社に行けず、家でも仕事ができない日はどういう扱いになる？",
+          "rank": 1,
+          "top": [
+            "special-leave.md > 災害と公共交通機関の停止",
+            "remote-work.md > 労働時間と災害",
+            "work-hours.md > 移動時間の扱い",
+            "absence-and-leave-of-absence.md > 遅刻と早退",
+            "devices.md > 持ち出しと保管"
+          ]
+        },
+        {
+          "id": "p07",
+          "type": "paraphrase",
+          "question": "赤ちゃんの世話で仕事を離れている間、お給料は出る？",
+          "rank": 1,
+          "top": [
+            "childcare-family-care.md > 育児休業中の給与と手当",
+            "childcare-family-care.md > 時間外労働の制限",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 短時間勤務"
+          ]
+        },
+        {
+          "id": "p08",
+          "type": "paraphrase",
+          "question": "親の介護のために長く休みたい。全部で何日まで取れる？",
+          "rank": 2,
+          "top": [
+            "childcare-family-care.md > 介護のための休暇と勤務の調整",
+            "childcare-family-care.md > 介護休業",
+            "childcare-family-care.md > 育児休業の期間と申し出",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "childcare-family-care.md > 育児と介護のための在宅勤務"
+          ]
+        },
+        {
+          "id": "p09",
+          "type": "paraphrase",
+          "question": "喫茶店でノートパソコンを開いて仕事をしてもいい？",
+          "rank": 1,
+          "top": [
+            "remote-work.md > 勤務場所",
+            "remote-work-2024.md > 勤務場所",
+            "remote-work.md > セキュリティ",
+            "remote-work-2024.md > セキュリティ",
+            "remote-work-2024.md > 利用の停止"
+          ]
+        },
+        {
+          "id": "p10",
+          "type": "paraphrase",
+          "question": "体を壊して長く会社を離れた後、また戻るにはどうすればいい？",
+          "rank": 3,
+          "top": [
+            "absence-and-leave-of-absence.md > 休職に入る前の確認",
+            "devices.md > 退職と返却",
+            "absence-and-leave-of-absence.md > 復職の手続き",
+            "office-facilities.md > 事故と違反",
+            "childcare-family-care.md > 復帰の前後の手続き"
+          ]
+        },
+        {
+          "id": "p11",
+          "type": "paraphrase",
+          "question": "自分で先に払ったお金は、いつ口座に戻ってくる？",
+          "rank": 3,
+          "top": [
+            "returns-exchange.md > 返金の処理",
+            "expense-claim.md > 仮払い",
+            "expense-claim.md > 申請の締切と支払日",
+            "glossary.md > 会計の言葉",
+            "absence-and-leave-of-absence.md > 休職に入る前の確認"
+          ]
+        },
+        {
+          "id": "p12",
+          "type": "paraphrase",
+          "question": "夜遅くに車を拾って帰った代金は、会社に出してもらえる？",
+          "rank": 4,
+          "top": [
+            "office-facilities.md > 事故と違反",
+            "devices.md > 持ち出しと保管",
+            "office-facilities.md > 郵便と宅配の受け取り",
+            "expense-claim.md > 交通費の精算",
+            "office-facilities.md > 来客の受け入れ"
+          ]
+        },
+        {
+          "id": "p13",
+          "type": "paraphrase",
+          "question": "泊まりがけで遠くに仕事に行くとき、ホテル代はいくらまで出る？都内の場合で教えて。",
+          "rank": 2,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-domestic.md > 宿泊費の上限",
+            "travel-domestic.md > 長期の出張",
+            "travel-domestic.md > 私用を挟む場合",
+            "travel-overseas.md > 宿泊費の上限"
+          ]
+        },
+        {
+          "id": "p14",
+          "type": "paraphrase",
+          "question": "取引先の人と夜に食事をするとき、一人分いくらまで使っていい？",
+          "rank": 2,
+          "top": [
+            "entertainment.md > 社内の打ち合わせでの飲食",
+            "entertainment.md > 社外との会食",
+            "entertainment.md > 招待を受けたとき",
+            "entertainment.md > 公務員と公的機関の相手",
+            "entertainment.md > 贈り物を贈る"
+          ]
+        },
+        {
+          "id": "p15",
+          "type": "paraphrase",
+          "question": "お客さんからもらった高そうな品物はどうすればいい？",
+          "rank": 1,
+          "top": [
+            "entertainment.md > 贈り物を受け取る",
+            "entertainment.md > 贈り物を贈る",
+            "entertainment.md > 招待を受けたとき",
+            "entertainment.md > 展示会と説明会の配り物",
+            "entertainment.md > 公務員と公的機関の相手"
+          ]
+        },
+        {
+          "id": "p16",
+          "type": "paraphrase",
+          "question": "心当たりのないスマホの確認通知が来た。何をすべき？",
+          "rank": 1,
+          "top": [
+            "vpn.md > 紛失や不審な通知",
+            "password.md > 多要素認証の登録",
+            "security-incident.md > 最初の30分でやること",
+            "devices.md > 業務用の携帯電話の使い方",
+            "devices.md > 紛失と盗難"
+          ]
+        },
+        {
+          "id": "p17",
+          "type": "paraphrase",
+          "question": "ログインで何回も打ち間違えて入れなくなった。どれくらい待てば直る？",
+          "rank": 1,
+          "top": [
+            "password.md > ロックされたとき",
+            "error-codes.md > 認証のエラー",
+            "work-hours.md > 打刻と修正",
+            "password.md > 画面のロック",
+            "password.md > 電子メールやチャットで聞かれた場合"
+          ]
+        },
+        {
+          "id": "p18",
+          "type": "paraphrase",
+          "question": "仕事のパソコンをどこかに置き忘れたら、まず何をする？",
+          "rank": 4,
+          "top": [
+            "devices.md > 持ち出しと保管",
+            "devices.md > 個人の記憶媒体と周辺機器",
+            "security-incident.md > 最初の30分でやること",
+            "devices.md > 紛失と盗難",
+            "devices.md > 貸与品の一覧と年次の確認"
+          ]
+        },
+        {
+          "id": "p19",
+          "type": "paraphrase",
+          "question": "間違った相手にメールを出してしまった。相手への削除のお願いは自分で送っていい？",
+          "rank": 1,
+          "top": [
+            "security-incident.md > 誤送信の対応",
+            "security-incident.md > 事故の種類",
+            "hr-records.md > 本人からの開示の請求",
+            "software-request.md > 無断利用が分かった場合",
+            "security-incident.md > 社外への連絡"
+          ]
+        },
+        {
+          "id": "p20",
+          "type": "paraphrase",
+          "question": "チャットAIに顧客の名前を打ち込んでも大丈夫？",
+          "rank": 1,
+          "top": [
+            "software-request.md > 生成AIの利用",
+            "software-request.md > 利用できる範囲",
+            "software-request.md > 無断利用が分かった場合",
+            "software-request.md > 新しく使いたい場合",
+            "software-request.md > ライセンスの管理"
+          ]
+        },
+        {
+          "id": "p21",
+          "type": "paraphrase",
+          "question": "紙を細かく切る機械が熱くなって動かなくなった。どのくらい休ませる？",
+          "rank": 1,
+          "top": [
+            "shredder.md > 停止したときの対処",
+            "shredder.md > 異常の表示",
+            "kx-500.md > 紙づまりの対処",
+            "kx-200.md > 省エネの設定",
+            "kx-500.md > 大量印刷の前に確認すること"
+          ]
+        },
+        {
+          "id": "p22",
+          "type": "paraphrase",
+          "question": "煙が出ていると電話がかかってきた。何分以内に折り返す？",
+          "rank": 1,
+          "top": [
+            "support-intake.md > 緊急度の判定",
+            "support-intake.md > 記録の残し方",
+            "devices.md > 紛失と盗難",
+            "support-intake.md > 電話で最初に聞くこと",
+            "security-incident.md > 最初の30分でやること"
+          ]
+        },
+        {
+          "id": "p23",
+          "type": "paraphrase",
+          "question": "買ってすぐ壊れた機械は、新しいのに替えてもらえる？期限はいつまで？",
+          "rank": 5,
+          "top": [
+            "returns-exchange.md > 廃棄する製品の引き取り",
+            "repair-flow.md > 代替機の貸し出し",
+            "devices.md > 故障",
+            "purchasing.md > 契約を伴う購入",
+            "returns-exchange.md > 初期不良の交換"
+          ]
+        },
+        {
+          "id": "p24",
+          "type": "paraphrase",
+          "question": "直すのに何日もかかりそうなとき、その間に使う機械は借りられる？費用はかかる？",
+          "rank": 1,
+          "top": [
+            "repair-flow.md > 代替機の貸し出し",
+            "devices.md > 故障",
+            "repair-flow.md > 訪問の安全",
+            "kx-200.md > 保守の契約",
+            "repair-flow.md > 訪問修理の流れ"
+          ]
+        },
+        {
+          "id": "p25",
+          "type": "paraphrase",
+          "question": "会社に入って最初の日は、何を持っていけばいい？",
+          "rank": 1,
+          "top": [
+            "onboarding.md > 最初の1週間の過ごし方",
+            "onboarding.md > 相談先の一覧",
+            "entertainment.md > 展示会と説明会の配り物",
+            "manager-labor-guide.md > 入社した部下の受け入れ",
+            "onboarding.md > 提出する書類"
+          ]
+        },
+        {
+          "id": "k01",
+          "type": "keyword",
+          "question": "E-4012",
+          "rank": 2,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 定着と現像のエラー",
+            "product-error-codes.md > コードの読み方",
+            "error-codes.md > 複合機の番号との違い",
+            "error-codes.md > 経費精算システムのエラー"
+          ]
+        },
+        {
+          "id": "k02",
+          "type": "keyword",
+          "question": "E-4013 が出た",
+          "rank": 2,
+          "top": [
+            "product-error-codes.md > 修理を依頼するときに伝えること",
+            "product-error-codes.md > 定着と現像のエラー",
+            "error-codes.md > 経費精算システムのエラー",
+            "error-codes.md > 複合機の番号との違い",
+            "product-error-codes.md > コードの読み方"
+          ]
+        },
+        {
+          "id": "k03",
+          "type": "keyword",
+          "question": "VPN-809",
+          "rank": 1,
+          "top": [
+            "error-codes.md > VPNのエラー",
+            "vpn.md > 問い合わせ先",
+            "vpn.md > 接続中の制限",
+            "vpn.md > 利用の記録",
+            "vpn.md > 接続の手順"
+          ]
+        },
+        {
+          "id": "k04",
+          "type": "keyword",
+          "question": "EXP-455 の意味は？",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 経費精算システムのエラー",
+            "error-codes.md > 複合機の番号との違い",
+            "glossary.md > 略語",
+            "product-error-codes.md > コードの読み方",
+            "product-error-codes.md > 修理を依頼するときに伝えること"
+          ]
+        },
+        {
+          "id": "k05",
+          "type": "keyword",
+          "question": "FS-28",
+          "rank": 1,
+          "top": [
+            "error-codes.md > 共有フォルダのエラー",
+            "manager-labor-guide.md > 時間外労働が多い部下への対応",
+            "manager-labor-guide.md > 毎月確認すること",
+            "shredder.md > 設置の場所と電源",
+            "error-codes.md > 複合機の番号との違い"
+          ]
+        },
+        {
+          "id": "k06",
+          "type": "keyword",
+          "question": "KX-200S の黒トナーの型番",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > 消耗品",
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 主な仕様",
+            "kx-200s.md > 製品の概要",
+            "kx-500.md > 消耗品"
+          ]
+        },
+        {
+          "id": "k07",
+          "type": "keyword",
+          "question": "KX-200 のドラムユニットの交換の目安",
+          "rank": 1,
+          "top": [
+            "kx-200.md > 消耗品",
+            "kx-200s.md > 消耗品",
+            "kx-500.md > 消耗品",
+            "kx-200s.md > 保守の契約",
+            "kx-200.md > 保守の契約"
+          ]
+        },
+        {
+          "id": "k08",
+          "type": "keyword",
+          "question": "FX-20S の取り付け",
+          "rank": 1,
+          "top": [
+            "kx-200s.md > ファクスの追加",
+            "kx-200s.md > 設置の条件",
+            "kx-200s.md > 省エネの設定",
+            "kx-200.md > 設置の条件",
+            "kx-200s.md > 製品の概要"
+          ]
+        },
+        {
+          "id": "k09",
+          "type": "keyword",
+          "question": "KX-500 の質量",
+          "rank": 1,
+          "top": [
+            "kx-500.md > 主な仕様",
+            "kx-500.md > 製品の概要",
+            "kx-200.md > 主な仕様",
+            "kx-500.md > 用紙の種類の設定",
+            "kx-500.md > 搬入と設置"
+          ]
+        },
+        {
+          "id": "k10",
+          "type": "keyword",
+          "question": "SH-30C の裁断寸法",
+          "rank": 1,
+          "top": [
+            "shredder.md > 2つの型の違い",
+            "shredder.md > 設置の場所と電源",
+            "shredder.md > 廃棄の区分と記録",
+            "shredder.md > 手入れ",
+            "shredder.md > 使ってはいけないもの"
+          ]
+        },
+        {
+          "id": "c01",
+          "type": "conditional",
+          "question": "契約社員に最初の有給休暇が付くのはいつ？何日？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "annual-leave-contract.md > 給与の支払い方",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave.md > 付与日と付与日数"
+          ]
+        },
+        {
+          "id": "c02",
+          "type": "conditional",
+          "question": "正社員は入社したその日に有給休暇が何日もらえる？",
+          "rank": 1,
+          "top": [
+            "annual-leave.md > 付与日と付与日数",
+            "annual-leave-contract.md > 正社員への登用と引き継ぎ",
+            "special-leave.md > 夏季休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave.md > 年5日の取得義務"
+          ]
+        },
+        {
+          "id": "c03",
+          "type": "conditional",
+          "question": "週3日勤務のパートには、半年たった時点で何日の有給が付く？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "work-hours.md > 適用範囲と標準の勤務時間",
+            "annual-leave-contract.md > 給与の支払い方"
+          ]
+        },
+        {
+          "id": "c04",
+          "type": "conditional",
+          "question": "パートが時間単位で有給を取ることはできる？",
+          "rank": 1,
+          "top": [
+            "annual-leave-contract.md > 繰り越しと取得単位",
+            "annual-leave.md > 取得の単位",
+            "annual-leave-contract.md > パートタイム社員の付与日数",
+            "work-hours.md > 適用範囲と標準の勤務時間",
+            "work-hours.md > 休憩の取り方"
+          ]
+        },
+        {
+          "id": "c05",
+          "type": "conditional",
+          "question": "契約社員が結婚するときの慶弔休暇は何日？",
+          "rank": 2,
+          "top": [
+            "special-leave.md > 慶弔休暇の日数",
+            "annual-leave-contract.md > 特別休暇の違い",
+            "special-leave.md > 慶弔の申請に必要な書類",
+            "special-leave.md > 特別休暇の申請の締切",
+            "annual-leave-contract.md > 年5日の取得義務と契約の終了"
+          ]
+        },
+        {
+          "id": "c06",
+          "type": "conditional",
+          "question": "海外出張で、管理職がヨーロッパに行くときの日当は？",
+          "rank": 1,
+          "top": [
+            "travel-overseas.md > 日当",
+            "travel-overseas.md > 帰国後の手続き",
+            "travel-overseas.md > 申請と承認",
+            "travel-overseas.md > 緊急時の連絡",
+            "manager-labor-guide.md > 部下の有給休暇の扱い"
+          ]
+        },
+        {
+          "id": "c07",
+          "type": "conditional",
+          "question": "国内の日帰り出張で、一般社員の日当はいくら？",
+          "rank": 1,
+          "top": [
+            "travel-domestic.md > 日当",
+            "travel-overseas.md > 日当",
+            "travel-domestic.md > 私用を挟む場合",
+            "travel-domestic.md > 体調不良と事故",
+            "work-hours.md > 移動時間の扱い"
+          ]
+        },
+        {
+          "id": "c08",
+          "type": "conditional",
+          "question": "20万円の備品を買うには、誰の承認が必要？",
+          "rank": 1,
+          "top": [
+            "purchasing.md > 金額ごとの承認者",
+            "purchasing.md > 発注と検収",
+            "purchasing.md > 契約を伴う購入",
+            "purchasing.md > 固定資産と備品の管理",
+            "purchasing.md > 見積もりの取り方"
+          ]
+        },
+        {
+          "id": "c09",
+          "type": "conditional",
+          "question": "勤続3年の社員が私傷病で休職できる期間は最長どれくらい？",
+          "rank": 1,
+          "top": [
+            "absence-and-leave-of-absence.md > 傷病による休職",
+            "absence-and-leave-of-absence.md > 自己都合の休職",
+            "special-leave.md > 看護・通院のための休暇",
+            "annual-leave-contract.md > 契約社員の年次有給休暇",
+            "annual-leave.md > 傷病と休暇"
+          ]
+        },
+        {
+          "id": "c10",
+          "type": "conditional",
+          "question": "今のルールで、リモートワークは週に何日まで？",
+          "rank": 2,
+          "top": [
+            "remote-work-2024.md > 利用できる日数",
+            "remote-work.md > 利用できる日数",
+            "remote-work-2024.md > 労働時間の扱い",
+            "remote-work-2024.md > 申請の見直し",
+            "remote-work-2024.md > 対象者"
+          ]
+        }
+      ],
+      "example": 2,
+      "columnBytes": 3076,
+      "tableSize": "1456 kB",
+      "top1": {
+        "min": 0.6885955030462924,
+        "max": 0.8495738806880775
+      },
+      "unanswerableTop1": {
+        "min": 0.6970690182057275,
+        "max": 0.7680348939823821
+      }
+    }
+  ]
+}

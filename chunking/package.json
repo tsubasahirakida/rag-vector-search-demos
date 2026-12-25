@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compare": "node compare.ts",
+    "show": "node show.ts",
+    "offsets": "node offsets.ts",
+    "ingest": "node ingest.ts"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compare": "node compare.ts",
+    "time": "node time.ts",
+    "cost": "node cost.ts"
+  }
+}
