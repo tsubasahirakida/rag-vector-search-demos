@@ -30,6 +30,10 @@ const response = await client.messages.create({
   system,
   messages: [{ role: 'user', content: question }],
 })
+if (response.stop_reason === 'refusal') {
+  throw new Error('モデルが回答を拒否しました')
+}
 for (const block of response.content) if (block.type === 'text') console.log(block.text)
+if (response.stop_reason === 'max_tokens') console.log('（途中で打ち切られました）')
 // cache_creation_input_tokens は書き込み、cache_read_input_tokens は読み取り
 console.log(response.usage)
