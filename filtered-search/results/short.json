@@ -1,0 +1,100 @@
+{
+  "measuredAt": "2026-12-25T01:00:25.780Z",
+  "loadAverage": [
+    4.212890625,
+    8.54833984375,
+    14.97021484375
+  ],
+  "plans": {
+    "50%": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 1)",
+    "10%": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 2)",
+    "1%": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 3)"
+  },
+  "rows": [
+    {
+      "iterative_scan": "off",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.927,
+      "時間(ms)": 0.7
+    },
+    {
+      "iterative_scan": "off",
+      "テナント": "10%",
+      "返った件数": 4.3,
+      "再現率@10": 0.428,
+      "時間(ms)": 0.77
+    },
+    {
+      "iterative_scan": "off",
+      "テナント": "1%",
+      "返った件数": 0.3,
+      "再現率@10": 0.033,
+      "時間(ms)": 0.76
+    },
+    {
+      "iterative_scan": "strict_order",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.927,
+      "時間(ms)": 0.75
+    },
+    {
+      "iterative_scan": "strict_order",
+      "テナント": "10%",
+      "返った件数": 10,
+      "再現率@10": 0.878,
+      "時間(ms)": 2.01
+    },
+    {
+      "iterative_scan": "strict_order",
+      "テナント": "1%",
+      "返った件数": 10,
+      "再現率@10": 0.939,
+      "時間(ms)": 13.57
+    },
+    {
+      "iterative_scan": "relaxed_order",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.927,
+      "時間(ms)": 0.7
+    },
+    {
+      "iterative_scan": "relaxed_order",
+      "テナント": "10%",
+      "返った件数": 10,
+      "再現率@10": 0.939,
+      "時間(ms)": 1.83
+    },
+    {
+      "iterative_scan": "relaxed_order",
+      "テナント": "1%",
+      "返った件数": 10,
+      "再現率@10": 0.989,
+      "時間(ms)": 10.84
+    }
+  ],
+  "maxScanTuples": [
+    {
+      "max_scan_tuples": 100,
+      "返った件数": 6.2,
+      "再現率@10": 0.312
+    },
+    {
+      "max_scan_tuples": 500,
+      "返った件数": 6.6,
+      "再現率@10": 0.338
+    },
+    {
+      "max_scan_tuples": 1000,
+      "返った件数": 9,
+      "再現率@10": 0.458
+    },
+    {
+      "max_scan_tuples": 20000,
+      "返った件数": 10,
+      "再現率@10": 0.939
+    }
+  ]
+}

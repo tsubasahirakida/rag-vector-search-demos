@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "limits": "node limits.ts",
+    "load": "node load.ts",
+    "compare": "node compare.ts",
+    "dims": "node dims.ts",
+    "signs": "node signs.ts",
+    "subvector": "node subvector.ts"
+  }
+}

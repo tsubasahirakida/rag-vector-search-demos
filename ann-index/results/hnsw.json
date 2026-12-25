@@ -1,0 +1,87 @@
+{
+  "measuredAt": "2026-12-25T00:57:46.910Z",
+  "loadAverage": [
+    5.18115234375,
+    11.732421875,
+    17.19921875
+  ],
+  "builds": [
+    {
+      "表": "chunks_10k",
+      "maintenance_work_mem": "512MB",
+      "seconds": 1.4,
+      "size": "20 MB"
+    },
+    {
+      "表": "chunks_20k",
+      "maintenance_work_mem": "512MB",
+      "seconds": 3,
+      "size": "39 MB"
+    },
+    {
+      "表": "chunks",
+      "maintenance_work_mem": "64MB",
+      "seconds": 5.8,
+      "size": "59 MB"
+    },
+    {
+      "表": "chunks",
+      "maintenance_work_mem": "512MB",
+      "seconds": 5,
+      "size": "59 MB"
+    }
+  ],
+  "results": [
+    {
+      "表": "chunks_10k",
+      "ef_search": 40,
+      "再現率@10": 0.969,
+      "時間(ms)": 0.43,
+      "インデックス使用": true
+    },
+    {
+      "表": "chunks_20k",
+      "ef_search": 40,
+      "再現率@10": 0.95,
+      "時間(ms)": 0.51,
+      "インデックス使用": true
+    },
+    {
+      "表": "chunks",
+      "ef_search": 10,
+      "再現率@10": 0.801,
+      "時間(ms)": 0.26,
+      "インデックス使用": true
+    },
+    {
+      "表": "chunks",
+      "ef_search": 40,
+      "再現率@10": 0.946,
+      "時間(ms)": 0.55,
+      "インデックス使用": true
+    },
+    {
+      "表": "chunks",
+      "ef_search": 100,
+      "再現率@10": 0.982,
+      "時間(ms)": 1.12,
+      "インデックス使用": true
+    },
+    {
+      "表": "chunks",
+      "ef_search": 200,
+      "再現率@10": 0.996,
+      "時間(ms)": 1.96,
+      "インデックス使用": true
+    }
+  ],
+  "notices": [
+    "index \"chunks_10k_hnsw\" does not exist, skipping",
+    "index \"chunks_10k_ivfflat\" does not exist, skipping",
+    "index \"chunks_20k_hnsw\" does not exist, skipping",
+    "index \"chunks_20k_ivfflat\" does not exist, skipping",
+    "index \"chunks_hnsw\" does not exist, skipping",
+    "index \"chunks_ivfflat\" does not exist, skipping",
+    "hnsw graph no longer fits into maintenance_work_mem after 28365 tuples"
+  ]
+}

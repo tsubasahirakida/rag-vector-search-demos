@@ -1,0 +1,29 @@
+{
+  "measuredAt": "2026-12-25T00:58:38.601Z",
+  "loadAverage": [
+    4.23876953125,
+    10.47265625,
+    16.42138671875
+  ],
+  "sql": "SELECT id FROM chunks ORDER BY embedding <=> $1 LIMIT 100",
+  "results": [
+    {
+      "iterative_scan": "off",
+      "ef_search": 40,
+      "LIMIT": 100,
+      "返った件数": 40
+    },
+    {
+      "iterative_scan": "off",
+      "ef_search": 100,
+      "LIMIT": 100,
+      "返った件数": 100
+    },
+    {
+      "iterative_scan": "strict_order",
+      "ef_search": 40,
+      "LIMIT": 100,
+      "返った件数": 100
+    }
+  ]
+}

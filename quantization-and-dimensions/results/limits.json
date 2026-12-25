@@ -1,0 +1,26 @@
+{
+  "measuredAt": "2026-12-25T01:01:06.773Z",
+  "loadAverage": [
+    3.513671875,
+    7.8330078125,
+    14.4130859375
+  ],
+  "results": [
+    {
+      "sql": "CREATE INDEX ON big USING hnsw (embedding vector_cosine_ops)",
+      "result": "ERROR:  vector column cannot have more than 2000 dimensions for hnsw index"
+    },
+    {
+      "sql": "CREATE INDEX ON big USING ivfflat (embedding vector_cosine_ops)",
+      "result": "ERROR:  vector column cannot have more than 2000 dimensions for ivfflat index"
+    },
+    {
+      "sql": "CREATE INDEX ON big USING hnsw ((embedding::halfvec(3072)) halfvec_cosine_ops)",
+      "result": "成功"
+    },
+    {
+      "sql": "CREATE INDEX ON big_half USING hnsw (embedding halfvec_cosine_ops)",
+      "result": "ERROR:  halfvec column cannot have more than 4000 dimensions for hnsw index"
+    }
+  ]
+}

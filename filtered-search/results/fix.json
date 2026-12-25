@@ -1,0 +1,125 @@
+{
+  "measuredAt": "2026-12-25T01:00:46.839Z",
+  "loadAverage": [
+    3.9482421875,
+    8.20458984375,
+    14.697265625
+  ],
+  "rows": [
+    {
+      "方法": "B-tree",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.927,
+      "時間(ms)": 0.55
+    },
+    {
+      "方法": "B-tree",
+      "テナント": "10%",
+      "返った件数": 10,
+      "再現率@10": 0.878,
+      "時間(ms)": 1.32
+    },
+    {
+      "方法": "B-tree",
+      "テナント": "1%",
+      "返った件数": 10,
+      "再現率@10": 1,
+      "時間(ms)": 0.14
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.927,
+      "時間(ms)": 0.54
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "10%",
+      "返った件数": 10,
+      "再現率@10": 0.878,
+      "時間(ms)": 1.51
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "1%",
+      "返った件数": 10,
+      "再現率@10": 1,
+      "時間(ms)": 0.13
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "50%",
+      "返った件数": 10,
+      "再現率@10": 0.963,
+      "時間(ms)": 0.46
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "10%",
+      "返った件数": 10,
+      "再現率@10": 0.987,
+      "時間(ms)": 0.29
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "1%",
+      "返った件数": 10,
+      "再現率@10": 1,
+      "時間(ms)": 0.08
+    }
+  ],
+  "builds": {
+    "部分インデックスの秒": 0.2,
+    "部分インデックスの大きさ": "568 kB",
+    "パーティションの秒": 4.6
+  },
+  "plans": [
+    {
+      "方法": "B-tree",
+      "テナント": "50%",
+      "plan": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 1)"
+    },
+    {
+      "方法": "B-tree",
+      "テナント": "10%",
+      "plan": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 2)"
+    },
+    {
+      "方法": "B-tree",
+      "テナント": "1%",
+      "plan": "Limit\n  ->  Sort\n        Sort Key: ((embedding <=> '[...]'::vector))\n        ->  Bitmap Heap Scan on chunks\n              Recheck Cond: (tenant_id = 3)\n              ->  Bitmap Index Scan on chunks_tenant\n                    Index Cond: (tenant_id = 3)"
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "50%",
+      "plan": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 1)"
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "10%",
+      "plan": "Limit\n  ->  Index Scan using chunks_hnsw on chunks\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 2)"
+    },
+    {
+      "方法": "部分インデックス",
+      "テナント": "1%",
+      "plan": "Limit\n  ->  Index Scan using chunks_hnsw_tenant3 on chunks\n        Order By: (embedding <=> '[...]'::vector)"
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "50%",
+      "plan": "Limit\n  ->  Index Scan using chunks_p1_embedding_idx on chunks_p1 chunks_partitioned\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 1)"
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "10%",
+      "plan": "Limit\n  ->  Index Scan using chunks_p2_embedding_idx on chunks_p2 chunks_partitioned\n        Order By: (embedding <=> '[...]'::vector)\n        Filter: (tenant_id = 2)"
+    },
+    {
+      "方法": "パーティション",
+      "テナント": "1%",
+      "plan": "Limit\n  ->  Sort\n        Sort Key: ((chunks_partitioned.embedding <=> '[...]'::vector))\n        ->  Seq Scan on chunks_p3 chunks_partitioned\n              Filter: (tenant_id = 3)"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: ann-index
+
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg19
+    # 並列でインデックスを作るときは共有メモリを使うので、Docker の既定（64MB）より大きくする
+    shm_size: 1g
+    command: ['postgres', '-c', 'shared_buffers=1GB']
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - '127.0.0.1:54312:5432'
+    volumes:
+      - data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'postgres', '-h', '127.0.0.1']
+      interval: 1s
+      retries: 30
+
+volumes:
+  data:

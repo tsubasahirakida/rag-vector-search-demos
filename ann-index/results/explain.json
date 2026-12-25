@@ -1,0 +1,48 @@
+{
+  "measuredAt": "2026-12-25T00:58:38.433Z",
+  "loadAverage": [
+    4.23876953125,
+    10.47265625,
+    16.42138671875
+  ],
+  "plans": [
+    {
+      "label": "ORDER BY と LIMIT",
+      "sql": "SELECT id FROM chunks ORDER BY embedding <=> $1 LIMIT 10",
+      "plan": [
+        "Limit",
+        "  ->  Index Scan using chunks_hnsw on chunks",
+        "        Order By: (embedding <=> '[...]'::vector)"
+      ]
+    },
+    {
+      "label": "LIMIT がない",
+      "sql": "SELECT id FROM chunks ORDER BY embedding <=> $1",
+      "plan": [
+        "Sort",
+        "  Sort Key: ((embedding <=> '[...]'::vector))",
+        "  ->  Seq Scan on chunks"
+      ]
+    },
+    {
+      "label": "類似度で並べる",
+      "sql": "SELECT id FROM chunks ORDER BY 1 - (embedding <=> $1) DESC LIMIT 10",
+      "plan": [
+        "Limit",
+        "  ->  Sort",
+        "        Sort Key: (('1'::double precision - (embedding <=> '[...]'::vector))) DESC",
+        "        ->  Seq Scan on chunks"
+      ]
+    },
+    {
+      "label": "演算子が違う（L2）",
+      "sql": "SELECT id FROM chunks ORDER BY embedding <-> $1 LIMIT 10",
+      "plan": [
+        "Limit",
+        "  ->  Sort",
+        "        Sort Key: ((embedding <-> '[...]'::vector))",
+        "        ->  Seq Scan on chunks"
+      ]
+    }
+  ]
+}

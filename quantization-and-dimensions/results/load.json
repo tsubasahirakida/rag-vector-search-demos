@@ -1,0 +1,25 @@
+{
+  "measuredAt": "2026-12-25T01:01:12.615Z",
+  "loadAverage": [
+    3.50146484375,
+    7.689453125,
+    14.28515625
+  ],
+  "columnBytes": [
+    {
+      "vector": 1544,
+      "halfvec": 776,
+      "bit": 56
+    }
+  ],
+  "tables": [
+    {
+      "table": "items",
+      "table_size": "47 MB"
+    },
+    {
+      "table": "items_half",
+      "table_size": "23 MB"
+    }
+  ]
+}

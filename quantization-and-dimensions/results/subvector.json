@@ -1,0 +1,10 @@
+{
+  "measuredAt": "2026-12-25T01:03:41.258Z",
+  "loadAverage": [
+    4.57470703125,
+    6.5615234375,
+    12.79052734375
+  ],
+  "sql": "\n  SELECT id FROM (\n    SELECT id, embedding FROM big\n    ORDER BY subvector(embedding, 1, 256)::vector(256) <=> subvector($1::vector, 1, 256)\n    LIMIT 40\n  ) AS candidates\n  ORDER BY embedding <=> $1::vector LIMIT 10\n",
+  "returned": 10
+}

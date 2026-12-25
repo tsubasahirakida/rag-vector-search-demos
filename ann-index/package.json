@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch.ts",
+    "embed": "node embed.ts",
+    "load": "node load.ts",
+    "exact": "node exact.ts",
+    "hnsw": "node hnsw.ts",
+    "ivfflat": "node ivfflat.ts",
+    "explain": "node explain.ts",
+    "limit": "node limit.ts",
+    "hit": "node hit.ts"
+  },
+  "dependencies": {
+    "hyparquet": "1.35.3"
+  }
+}

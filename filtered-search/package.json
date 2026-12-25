@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "load": "node load.ts",
+    "short": "node short.ts",
+    "fix": "node fix.ts"
+  }
+}
