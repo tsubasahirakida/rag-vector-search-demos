@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "toy": "node rrf-toy.ts",
+    "ingest": "node ingest.ts",
+    "examples": "node examples.ts",
+    "eval": "node eval.ts",
+    "sensitivity": "node sensitivity.ts"
+  }
+}

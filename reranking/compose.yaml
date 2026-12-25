@@ -1,0 +1,18 @@
+name: reranking
+
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg19
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - '127.0.0.1:54310:5432'
+    volumes:
+      - data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'postgres', '-h', '127.0.0.1']
+      interval: 1s
+      retries: 30
+
+volumes:
+  data:

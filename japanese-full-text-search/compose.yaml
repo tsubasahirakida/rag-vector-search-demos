@@ -1,0 +1,21 @@
+name: japanese-full-text-search
+
+services:
+  db:
+    build: .
+    image: japanese-full-text-search-db:pg19
+    environment:
+      POSTGRES_PASSWORD: postgres
+    # pg_bigm は、起動時にライブラリを読み込む設定が要る
+    command: ['postgres', '-c', 'shared_preload_libraries=pg_bigm']
+    ports:
+      - '127.0.0.1:54308:5432'
+    volumes:
+      - data:/var/lib/postgresql
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'postgres', '-h', '127.0.0.1']
+      interval: 1s
+      retries: 30
+
+volumes:
+  data:

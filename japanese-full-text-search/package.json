@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.ts",
+    "bm25": "node bm25-toy.ts",
+    "explore": "node explore.ts",
+    "tokens": "node tokens.ts",
+    "examples": "node examples.ts",
+    "eval": "node eval.ts"
+  }
+}
